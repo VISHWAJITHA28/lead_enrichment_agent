@@ -1,0 +1,83 @@
+[
+  {
+    "domain": "postman.com",
+    "status": "success",
+    "company_name": "Postman",
+    "company_overview": "Postman is an API platform for building and using APIs. Postman simplifies each step of the API lifecycle and streams collaboration so you can create better APIs—faster.",
+    "target_audience": "The platform is built for developers and engineering teams that design, test, manage, and distribute APIs.",
+    "contact_emails": [
+      "help@postman.com",
+      "info-jp@postman.com",
+      "info@postman.com"
+    ],
+    "leadership": [
+      {
+        "name": "Abhinav Asthana",
+        "title": "CEO and Co-founder",
+        "linkedin_url": "https://www.linkedin.com/in/abhinavasthana",
+        "source": "website",
+        "linkedin_source": "web_search"
+      },
+      {
+        "name": "Ankit Sobti",
+        "title": "Co-founder",
+        "linkedin_url": "https://www.linkedin.com/in/ankit-sobti",
+        "source": "website",
+        "linkedin_source": "web_search"
+      },
+      {
+        "name": "Abhijit Kane",
+        "title": "Co-founder",
+        "linkedin_url": "https://www.linkedin.com/in/abhijitkane",
+        "source": "website",
+        "linkedin_source": "web_search"
+      }
+    ],
+    "confidence_score": 1.0,
+    "pages": [
+      {
+        "url": "https://www.postman.com/",
+        "ok": true,
+        "status_code": 200,
+        "error": null
+      },
+      {
+        "url": "https://www.postman.com/company/about-postman/",
+        "ok": true,
+        "status_code": 200,
+        "error": null
+      },
+      {
+        "url": "https://www.postman.com/company/contact-us/",
+        "ok": true,
+        "status_code": 200,
+        "error": null
+      },
+      {
+        "url": "https://www.postman.com/pricing/",
+        "ok": true,
+        "status_code": 200,
+        "error": null
+      },
+      {
+        "url": "https://www.postman.com/company/contact-sales/",
+        "ok": true,
+        "status_code": 200,
+        "error": null
+      }
+    ],
+    "agent_trace": [
+      "Standard pages first -> https://www.postman.com/company/about-postman, https://www.postman.com/company/contact-us, https://www.postman.com/pricing, https://www.postman.com/company/contact-sales",
+      "We have company description, generic contact emails, and founder names, but no pages with executive/team LinkedIn profiles; none of the remaining candidate links appear to contain that information. -> stop browsing"
+    ],
+    "usage": {
+      "llm_calls": 2,
+      "input_tokens": 6576,
+      "output_tokens": 761,
+      "estimated_cost_usd": 0.00271
+    },
+    "errors": [],
+    "scraped_at": "2026-12-29T05:06:33+00:00",
+    "duration_seconds": 37.8
+  }
+]
